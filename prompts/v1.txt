@@ -1,0 +1,1 @@
+Müşteri mesajını sınıflandır ve cevap ver. JSON döndür: category, reply.
